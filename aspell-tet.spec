@@ -12,7 +12,7 @@ Summary:	%{languageenglazy} files for aspell
 Name:		aspell-%{languagecode}
 Epoch:		1
 Version:	0.1.1
-Release:	1
+Release:	2
 Group:		System/Internationalization
 License:	GPLv2
 Url:		https://aspell.net/
@@ -55,6 +55,5 @@ chmod 644 Copyright README doc/*
 
 %files
 %doc README Copyright doc/*
-%doc doc/*
 %{_libdir}/aspell-%{aspell_ver}/*
 
